@@ -1,0 +1,107 @@
+# Hosting Price Plans – HTML & CSS Project
+
+This project presents a clean, responsive, and animated **Hosting Price Plans** webpage built using pure **HTML + CSS**.  
+It displays three hosting plans with hover animations, visual highlights, and a modern layout.
+
+---
+
+## 📁 Project Structure
+
+```
+├── PricePlans.html      # Main webpage structure (HTML)
+├── PricePlans.css       # Styling, layout, and animations (CSS)
+├── launch.json          # VSCode debugging config (optional)
+└── README.md            # This documentation
+```
+
+---
+
+## 🎨 Features
+
+### ✔ Three Pricing Plans
+- **Basic**
+- **Standard (Most Popular)**
+- **Premium**
+
+Each plan includes:
+- Storage amount  
+- Bandwidth  
+- Free domain availability  
+
+### ✔ Animations & Hover Effects
+- Card zoom-in animation  
+- Soft shadow on hover  
+- Highlighted frame for the most popular plan  
+
+### ✔ Clean UI & Layout
+- Header with title and subtitle  
+- Search input (visual-only)  
+- Responsive Flexbox layout  
+- Smooth transitions and modern styling  
+
+---
+
+## 🚀 How to Run
+
+Open the webpage via any method:
+
+Double-click:
+```
+PricePlans.html
+```
+
+Or run with VSCode Live Server:
+```
+Right-click → Open with Live Server
+```
+
+---
+
+## 🛠 Optional: VSCode Debug
+
+The file:
+```
+launch.json
+```
+is an internal VSCode debugging configuration used to auto‑launch Chrome.  
+It is **not required** for the webpage to work.
+
+---
+
+## 📄 File Descriptions
+
+### **PricePlans.html**
+Defines:
+- Header  
+- Search bar  
+- Hosting plan cards  
+- Select buttons  
+
+### **PricePlans.css**
+Controls:
+- Layout and Flexbox  
+- Fonts and color palette  
+- Hover animations  
+- Cards visual design  
+
+### **launch.json**
+VSCode debugging helper (optional, not essential for GitHub).
+
+---
+
+## ✔ Recommended to Upload to GitHub
+You should upload:
+- `PricePlans.html`
+- `PricePlans.css`
+- `README.md` (this file)
+
+---
+
+## ❌ Not Recommended to Upload
+Do **NOT** upload:
+- `launch.json`  → internal VSCode config, not part of the project
+
+---
+
+## 👤 Author
+Frontend assignment project uploaded for learning, documentation, and portfolio use.
